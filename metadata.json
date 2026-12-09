@@ -1,0 +1,6 @@
+{
+  "name": "Friday",
+  "description": "Hands-free native Android voice assistant with wake word detection, offline command control, and futuristic orb UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
